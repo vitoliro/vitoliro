@@ -1,7 +1,7 @@
 # Victor Santos
 
 **Dados & Automação** · Power BI · Power Query · Power Automate · Databricks · SQL
-Rio de Janeiro, RJ · [LinkedIn](https://www.linkedin.com/in/victorsantos-dados)
+Rio de Janeiro, RJ · [Portfólio](https://victorsantos-dados.vercel.app) · [LinkedIn](https://www.linkedin.com/in/victorsantos-dados)
 
 Transformo rotinas manuais de **Departamento Pessoal e Saúde Ocupacional** em processos automatizados, rastreáveis e com indicadores. Hoje minhas automações atendem uma base de **mais de 2 mil colaboradores** em uma empresa do setor de óleo e gás.
 
