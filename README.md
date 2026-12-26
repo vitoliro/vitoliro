@@ -12,8 +12,8 @@ Transformo rotinas manuais de **Departamento Pessoal e Saúde Ocupacional** em p
 | Projeto | O que resolve | Stack |
 |---|---|---|
 | [**powerbi-saude-ocupacional**](https://github.com/vitoliro/powerbi-saude-ocupacional) | Dois relatórios Power BI (PBIP) com dados fictícios: controle de ASOs (vencimentos, agendamentos, faltas) e simulação de custo de exames | Power BI · DAX · Power Query |
-| [**automacao-saude-ocupacional**](https://github.com/vitoliro/automacao-saude-ocupacional) | Robôs e fluxos que organizam ASOs, conferem liberações e disparam lembretes (dados fictícios) | PowerShell · Power Automate · Office Scripts |
-| **Painel PCMSO** *(projeto interno, não público)* | Extração automática dos PCMSOs em PDF para uma base única consultável por base, embarcação, GHE, função, riscos e exames, com controle de revisões e aviso de novos documentos. Painel publicado no **Databricks**, com versão HTML para quem ainda não tem acesso | Databricks · PowerShell · Node.js · SharePoint · Power Automate |
+| [**automacao-saude-ocupacional**](https://github.com/vitoliro/automacao-saude-ocupacional) | Robôs e fluxos que organizam ASOs, conferem liberações, disparam lembretes, checam o exame demissional e carregam as bases do TOTVS RM (dados fictícios) | PowerShell · Power Automate · Office Scripts |
+| **Painel PCMSO** *(projeto interno, não público)* | Extração automática dos PCMSOs em PDF para uma base única consultável por base, embarcação, GHE, função, riscos e exames, com controle de revisões e aviso de novos documentos. Painel em HTML em uso pela equipe, com versão em teste no **Databricks** | PowerShell · Node.js · SharePoint · Power Automate · Databricks (em teste) |
 
 ## Resultados
 
